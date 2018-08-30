@@ -1,1 +1,2 @@
-Welcome to the hello-world wiki!
+ここに来ても何もありません。
+申し訳ない。
